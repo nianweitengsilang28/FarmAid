@@ -29,7 +29,7 @@
 
 ## 当前状态
 
-**阶段 0 已完成** ✅ → 下一个 Step：**1.1 后端认证 API**
+**阶段 0 已完成** ✅ → **Step 1.1 已完成** ✅ → 下一个 Step：**1.2 Android 登录注册 UI**
 
 ## 常用命令
 
@@ -40,7 +40,10 @@ cd E:\Project\Android\snayapp && ./gradlew assembleDebug
 # 清理构建
 cd E:\Project\Android\snayapp && ./gradlew clean
 
-# 后端启动（需先安装 Maven + MySQL）
+# 后端编译（需 JDK 8+ + Maven）
+cd E:\Project\Android\snayapp-server && mvn compile
+
+# 后端启动（需先安装 MySQL 并创建 snayapp 数据库）
 cd E:\Project\Android\snayapp-server && mvn spring-boot:run
 ```
 
